@@ -274,7 +274,13 @@ footer{
 <section id="quote">
   <h2 class="section-title">Instant Quote</h2>
   <div class="card">
-    <form id="quoteForm">
+   <form
+  id="quoteForm"
+  name="quote"
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+>
       <input placeholder="Vehicle Year">
       <input placeholder="Vehicle Make">
       <input placeholder="Vehicle Model">
